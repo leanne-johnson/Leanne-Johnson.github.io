@@ -22,7 +22,7 @@ a {
 }
 
 a:hover {
-  color: #c09;
+  color: #1a3a5c;
 }
 
 .site-center {
@@ -89,20 +89,17 @@ a:hover {
 }
 
 #content-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
   max-width: 100%;
 }
 
-#content-left img,
-.bio-placeholder {
+#content-left img {
   display: block;
   width: 100%;
   max-width: 460px;
   height: auto;
-}
-
-.bio-placeholder {
-  aspect-ratio: 460 / 520;
-  background: linear-gradient(145deg, #1a3a5c 0%, #4a7fa5 45%, #c4dde8 100%);
 }
 
 #content-right {
@@ -152,7 +149,10 @@ a:hover {
   color: #000;
 }
 
-#listcv a:hover,
+#listcv a:hover {
+  color: #1a3a5c;
+}
+
 #listcv a.active {
   color: #c09;
 }
