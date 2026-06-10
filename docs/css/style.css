@@ -12,7 +12,7 @@ body {
   background: #fff;
   color: #000;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 22px;
 }
 
@@ -44,12 +44,12 @@ a:hover {
   justify-content: flex-end;
   margin-top: -40px;
   margin-bottom: 20px;
-  font-size: 15px;
+  font-size: 1.2rem;
   background: #fff;
 }
 
 #menu a.current {
-  color: #c09;
+  color: rgb(34, 37, 199);
 }
 
 .menu-item {
@@ -76,34 +76,28 @@ a:hover {
   clear: both;
 }
 
-/* Bio page */
+/* Bio page — 2×2 grid */
 
-#content {
+.bio-grid {
   margin-top: 30px;
   width: 100%;
-  clear: both;
   display: grid;
-  grid-template-columns: 450px 1fr;
-  gap: 40px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 32px 40px;
   align-items: start;
 }
 
-#content-left {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  max-width: 100%;
+.bio-cell {
+  min-width: 0;
+  /* max-height: 460px; */
 }
 
-#content-left img {
+.bio-cell img {
   display: block;
   width: 100%;
-  max-width: 460px;
   height: auto;
-}
-
-#content-right {
-  min-width: 0;
+  /* max-height: 460px; */
 }
 
 #content-body {
@@ -115,7 +109,7 @@ a:hover {
 }
 
 #content-body .lead {
-  font-size: 16px;
+  font-size: 1.2rem;
 }
 
 /* CV page */
@@ -168,7 +162,7 @@ a:hover {
 }
 
 .cv-section h2 {
-  font-size: 12px;
+  font-size: 1rem;
   font-weight: bold;
   margin: 0 0 10px;
   text-transform: none;
@@ -199,7 +193,7 @@ a:hover {
   border-top: 1px solid #b0d0fe;
   clear: both;
   text-align: center;
-  font-size: 12px;
+  font-size: 1rem;
 }
 
 .clear {
@@ -231,7 +225,7 @@ a:hover {
     margin-bottom: 24px;
   }
 
-  #content {
+  .bio-grid {
     grid-template-columns: 1fr;
   }
 
