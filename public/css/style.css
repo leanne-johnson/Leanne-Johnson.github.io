@@ -1,0 +1,253 @@
+/* Leanne Johnson — inspired by tuanmami.com */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  line-height: 22px;
+}
+
+a {
+  color: #000;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #c09;
+}
+
+.site-center {
+  display: flex;
+  justify-content: center;
+}
+
+#wrapper {
+  width: 100%;
+  max-width: 1000px;
+  padding: 100px 16px 40px;
+  position: relative;
+}
+
+#menu {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -40px;
+  margin-bottom: 20px;
+  font-size: 15px;
+  background: #fff;
+}
+
+#menu a.current {
+  color: #c09;
+}
+
+.menu-item {
+  flex: 0 0 auto;
+}
+
+.menu-item::after {
+  content: ' |';
+  color: #000;
+}
+
+.menu-item:last-child::after {
+  content: '';
+}
+
+#wapcontent {
+  clear: both;
+  width: 100%;
+}
+
+#menu::after {
+  content: '';
+  display: table;
+  clear: both;
+}
+
+/* Bio page */
+
+#content {
+  margin-top: 30px;
+  width: 100%;
+  clear: both;
+  display: grid;
+  grid-template-columns: 450px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+#content-left {
+  max-width: 100%;
+}
+
+#content-left img,
+.bio-placeholder {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+}
+
+.bio-placeholder {
+  aspect-ratio: 460 / 520;
+  background: linear-gradient(145deg, #1a3a5c 0%, #4a7fa5 45%, #c4dde8 100%);
+}
+
+#content-right {
+  min-width: 0;
+}
+
+#content-body {
+  text-align: justify;
+}
+
+#content-body p {
+  margin: 0 0 1em;
+}
+
+#content-body .lead {
+  font-size: 16px;
+}
+
+/* CV page */
+
+.cv-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+#listcv {
+  flex: 0 0 200px;
+  position: sticky;
+  top: 24px;
+  align-self: flex-start;
+  margin: 10px 0 0 10px;
+}
+
+#listcv ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#listcv li {
+  margin-bottom: 6px;
+}
+
+#listcv a {
+  color: #000;
+}
+
+#listcv a:hover,
+#listcv a.active {
+  color: #c09;
+}
+
+#cvcontent {
+  flex: 1 1 520px;
+  min-width: 0;
+  max-width: 760px;
+}
+
+.cv-section {
+  margin-bottom: 28px;
+}
+
+.cv-section h2 {
+  font-size: 12px;
+  font-weight: bold;
+  margin: 0 0 10px;
+  text-transform: none;
+}
+
+.cv-section ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.cv-section li {
+  margin-bottom: 6px;
+}
+
+.cv-section p {
+  margin: 0 0 8px;
+}
+
+.cv-contact p {
+  margin: 0 0 6px;
+}
+
+/* Footer */
+
+#footer {
+  margin-top: 48px;
+  padding-top: 12px;
+  border-top: 1px solid #b0d0fe;
+  clear: both;
+  text-align: center;
+  font-size: 12px;
+}
+
+.clear {
+  clear: both;
+}
+
+/* Bio “more” toggle */
+
+.morecontent span {
+  display: none;
+}
+
+.morelink {
+  color: #c09;
+}
+
+.morelink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  #wrapper {
+    padding-top: 60px;
+  }
+
+  #menu {
+    justify-content: flex-start;
+    margin-top: 0;
+    margin-bottom: 24px;
+  }
+
+  #content {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-layout {
+    flex-direction: column;
+  }
+
+  #listcv {
+    position: static;
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  #listcv ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+}
